@@ -15,6 +15,7 @@ html {
   font-family: "Familjen Grotesk", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
+  position: relative;
 }
 
 body {
@@ -47,12 +48,16 @@ nav {
   display: block;
   justify-content: center;
   align-self: center;
-  border: none;
 }
 
 .btn {
   padding: 1.2rem;
   background-color: var(--main-background-color);
+  border: none;
+}
+
+.btn:hover {
+  cursor: pointer;
 }
 
 ion-icon {
@@ -61,6 +66,10 @@ ion-icon {
 
 main {
   margin-top: 9rem;
+}
+
+.recomm-text {
+  font-size: 5rem;
 }
 
 .products {
@@ -73,10 +82,15 @@ main {
 }
 
 .product {
+  position: relative;
   display: flex;
   flex-direction: column;
   background: #f8f8f8;
   border-radius: 8px;
+}
+
+.product:hover {
+  cursor: pointer;
 }
 
 .product-img {
@@ -98,8 +112,67 @@ main {
 .product-name {
   font-size: 2rem;
   color: var(--grey);
+  margin-bottom: 2rem;
+}
+
+.product-interact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .product-price {
   font-size: 3rem;
+}
+
+.btn-add--cart {
+}
+
+.product-rating {
+  position: absolute;
+  font-size: 3rem;
+  background-color: var(--main-background-color);
+  padding: 0.5rem 1.5rem;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  right: 4px;
+  top: 2px;
+}
+
+.pop-up-window {
+  width: 100vw;
+  height: 100vh;
+  /* position: absolute; */
+  top: 0;
+  background-color: #14080825;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.window-product--details {
+  display: flex;
+  width: 50%;
+}
+
+.window-product--details img {
+  flex-grow: 1;
+}
+
+.window-product--details h1 {
+  font-size: 3rem;
+}
+
+.window-product--details h2 {
+  font-size: 2.5rem;
+}
+
+.window-product--details p {
+  margin-top: 2.1rem;
+  line-height: 1.4;
+  font-size: 2.4rem;
 }
