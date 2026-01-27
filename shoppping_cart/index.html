@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap"
+    rel="stylesheet">
+  <!-- Module version (ESM) -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <!-- For browsers that don’t support modules -->
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+
+  <div class="root">
+
+    <nav>
+
+      <input type="text" placeholder="Search Desired Product" class="search-product">
+      <button class="btn nav-btn btn-login">
+        <ion-icon name="person-outline"></ion-icon>
+      </button>
+      <button class="btn nav-btn btn-shopping--cart"><ion-icon name="cart-outline"></ion-icon></button>
+
+    </nav>
+
+    <main>
+
+      <h1 class="recomm-text">Recommendations</h1>
+
+      <div class="products"></div>
+
+    </main>
+
+  </div>
+
+
+  <div class="pop-up-window hidden">
+
+    <div class="window-product--details">
+    </div>
+
+  </div>
+
+  <script src="./script.js"></script>
+
+</body>
+
+</html>
